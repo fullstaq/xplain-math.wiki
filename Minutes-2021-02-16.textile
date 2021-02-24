@@ -1,8 +1,8 @@
 from last time:
 
 Mike action items
-  wiki
-    github
+bq. wiki
+bq. github
 
   microsite refs
     -TODO
