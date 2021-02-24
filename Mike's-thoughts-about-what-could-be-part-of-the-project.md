@@ -25,6 +25,13 @@
 * video can be played at high speed
 * close captioning is provided for video
 * small apps can be embedded within a path
+* support for video, audio, text, quiz, worksheet, homework in-place
+* in-app grading
+* in-app answer submission with instant result feedback to student
+* score tracking
+* active time on site tracking
+* grading & export
+* integrate with current tools: Canvas, Edpuzzle, IXL, Notability, Schoology, Google Docs
 
 # Goals
 * content should be bite-sized
@@ -38,3 +45,5 @@
 * teach by creating content, review metrics, improve and do it again
 * collaboration between teachers is key
 * support classes: Math, English, Economics, Statistics, Chemistry, Organic Chemistry, Geography, Geology, Languages
+* focus on increasing understanding, not on test or homework scores
+* start small and build: 1 teacher, 1 class, 2 person coding & deployment team, 1 UX person
