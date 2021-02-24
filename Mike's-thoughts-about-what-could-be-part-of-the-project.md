@@ -13,3 +13,28 @@
 * link in the path should be able to display video
 * link in the path should be able to display PDF
 * a student should get points for traversing the path and for watching video. Points should be shown on the page.
+* a teacher can make a lesson
+* a teacher can make a path through lesson content
+* a teacher can add a node in the graph through a UI
+* a teacher can link to other content nodes (directed graph - cyclic is fine) with student prompt / question text on each
+* a teacher can use content nodes, graphs, or subgraphs from other teachers
+* students see their teacher's lessons
+* students are directed to find the teacher for their school
+* teachers can upvote other teacher's content
+* students can upvote their teacher's content
+* video can be played at high speed
+* close captioning is provided for video
+* small apps can be embedded within a path
+
+# Goals
+* content should be bite-sized
+* content should be conversational
+* it would be cool to get some well known people to contribute a part of a lesson
+* content may align with state or local curriculum
+* content may align more directly with a book
+* pay model for content providers - request additions to a path from a teacher you like
+* pay model for content providers - go fund me style $ feed back to teacher, but all content is public
+* teach once and refine -- avoid repeating yourself
+* teach by creating content, review metrics, improve and do it again
+* collaboration between teachers is key
+* support classes: Math, English, Economics, Statistics, Chemistry, Organic Chemistry, Geography, Geology, Languages
