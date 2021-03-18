@@ -1,4 +1,4 @@
-This is the set of minutes for the meetings we've had so far.
+This is the set of minutes (some weeks are missing) for the meetings we've had so far.
 
 [2021-03-16](https://github.com/fullstaq/xplain-math/wiki/Minutes-2021-03-16)
 
